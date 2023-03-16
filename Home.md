@@ -4,7 +4,7 @@
 ***
 ### Instructions: 
 
-1. Start by downloading the PowerShell script or cloning the repository to your local computer.  
+1. Start by downloading the PowerShell script or cloning the repository to your local computer. You may follow this brief guide to clone the remote repo [ Blaine Robertson - Clone a GitHub Repository Using VS Code](https://www.youtube.com/watch?v=pVQCJ6sY8AQ) input the URL below in Vs Code when prompted for a repository URL: https://github.com/kampf1510/Windows-Troubleshooting-Collector.git
 > Optional: Edit the script in ISE, adjust any of the log, SFC, DISM, Event Viewer variables etc. 
 2. Run the script as administrator.
 
